@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T21:39:01.681630+00:00",
+  "updated_at": "2026-11-22T21:40:34.616411+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -17,22 +17,13 @@
       "閉店セール"
     ],
     "unconfigured_types": [
+      "蚤の市",
       "忘れ物市",
       "骨董市",
       "閉店セール"
     ]
   },
   "events": [
-    {
-      "name": "中之島「古着&ヴィンテージ」祭り",
-      "type": "蚤の市",
-      "pref": "大阪",
-      "place": "中央公会堂前広場",
-      "url": "https://garagesale.co.jp/schedule/expo_recycle?id=255",
-      "date": "2026-11-22",
-      "source": "日本ガレージセール協会",
-      "status": "掲載情報・要開催確認"
-    },
     {
       "name": "サンシャインワーフ神戸 フリーマーケット",
       "type": "フリーマーケット",
@@ -44,6 +35,26 @@
       "status": "掲載情報・要開催確認"
     },
     {
+      "name": "スーパーセンター プラント木津川 フリーマーケット(11月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "スーパーセンター プラント木津川店",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-11-29",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "平安神宮前 岡崎公園フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "岡崎公園",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-02",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
       "name": "サンシャインワーフ神戸 フリーマーケット",
       "type": "フリーマーケット",
       "pref": "兵庫",
@@ -51,6 +62,36 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2026-12-05",
       "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "ファミリーフリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "国崎クリーンセンター啓発施設・ゆめほたる",
+      "url": "https://www.kunisakicc.jp/yumehotaru/",
+      "date": "2026-12-06",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "ばらいけ公園 de フリマ(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "原池公園 特設会場",
+      "url": "https://swapmeet.ne.jp/info/baraike_park",
+      "date": "2026-12-12",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "京都市役所前広場フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "京都市役所前広場",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-13",
+      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -71,6 +112,16 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2026-12-19",
       "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "安満遺跡公園フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "安満遺跡公園",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-19",
+      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -98,7 +149,7 @@
     "サンシャインワーフ神戸: 6 records",
     "fmfm 関西骨董市・蚤の市: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "fmfm 関西フリーマーケット: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
-    "日本ガレージセール協会: 1 records",
+    "日本ガレージセール協会: 0 records",
     "あまがさきキューズモール 忘れ物市: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "閉店セール: 専用の検証済み収集先は未設定"
   ],
@@ -118,8 +169,8 @@
     {
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
-      "status": "取得失敗: HTTPError: 504 Server Error: Gateway Time-out for url: https://www.walkerplus.com/event_list/ar0700/eg0115/",
-      "count": 0
+      "status": "取得成功",
+      "count": 6
     },
     {
       "source": "日本スワップミート協会",
@@ -230,8 +281,8 @@
     },
     {
       "source": "日本ガレージセール協会",
-      "status": "取得成功",
-      "count": 1
+      "status": "取得0件",
+      "count": 0
     },
     {
       "source": "あまがさきキューズモール 忘れ物市",
@@ -242,21 +293,21 @@
   "source_summary": {
     "registered": 18,
     "url_unverified": 2,
-    "generic_with_events": 0,
+    "generic_with_events": 1,
     "generic_accessible_zero": 7,
-    "generic_failed": 5,
+    "generic_failed": 4,
     "legacy_checks": 5,
-    "legacy_successful_checks": 2,
-    "unique_events": 7,
+    "legacy_successful_checks": 1,
+    "unique_events": 12,
     "active_sources": [
-      "フリマへGO!",
-      "日本ガレージセール協会"
+      "ウォーカープラス",
+      "フリマへGO!"
     ],
     "active_types": [
-      "フリーマーケット",
-      "蚤の市"
+      "フリーマーケット"
     ],
     "missing_types": [
+      "蚤の市",
       "忘れ物市",
       "骨董市",
       "閉店セール"
