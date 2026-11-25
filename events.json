@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T21:56:12.223945+00:00",
+  "updated_at": "2026-11-25T21:57:06.753807+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -35,6 +35,36 @@
       "status": "掲載情報・要開催確認"
     },
     {
+      "name": "スーパーセンター プラント木津川 フリーマーケット(11月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "スーパーセンター プラント木津川店",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-11-29",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "平安神宮前 岡崎公園フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "岡崎公園",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-02",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "東本願寺前 お東さんフリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "東本願寺前市民広場",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-04",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
       "name": "サンシャインワーフ神戸 フリーマーケット",
       "type": "フリーマーケット",
       "pref": "兵庫",
@@ -42,6 +72,46 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2026-12-05",
       "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "ファミリーフリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "国崎クリーンセンター啓発施設・ゆめほたる",
+      "url": "https://www.kunisakicc.jp/yumehotaru/",
+      "date": "2026-12-06",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "ばらいけ公園 de フリマ(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "原池公園 特設会場",
+      "url": "https://swapmeet.ne.jp/info/baraike_park",
+      "date": "2026-12-12",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "さきしまコスモタワーチャリティフリマ(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "大阪府咲洲庁舎(さきしまコスモタワー)フェスパ 1F特設会場",
+      "url": "https://swapmeet.ne.jp/info/cosmotower",
+      "date": "2026-12-13",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "京都市役所前広場フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "京都市役所前広場",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-13",
+      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -62,6 +132,16 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2026-12-19",
       "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "安満遺跡公園フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "安満遺跡公園",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-19",
+      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -109,8 +189,8 @@
     {
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
-      "status": "取得失敗: ReadTimeout: HTTPSConnectionPool(host='www.walkerplus.com', port=443): Read timed out. (read timeout=18)",
-      "count": 0
+      "status": "取得成功",
+      "count": 8
     },
     {
       "source": "日本スワップミート協会",
@@ -233,13 +313,14 @@
   "source_summary": {
     "registered": 18,
     "url_unverified": 2,
-    "generic_with_events": 0,
+    "generic_with_events": 1,
     "generic_accessible_zero": 7,
-    "generic_failed": 5,
+    "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 6,
+    "unique_events": 14,
     "active_sources": [
+      "ウォーカープラス",
       "フリマへGO!"
     ],
     "active_types": [
