@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T21:57:06.753807+00:00",
+  "updated_at": "2026-11-26T21:52:30.599129+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -51,16 +51,6 @@
       "place": "岡崎公園",
       "url": "https://www.nadeshikofurima.com/",
       "date": "2026-12-02",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "東本願寺前 お東さんフリーマーケット(12月)",
-      "type": "フリーマーケット",
-      "pref": "京都",
-      "place": "東本願寺前市民広場",
-      "url": "https://www.nadeshikofurima.com/",
-      "date": "2026-12-04",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -190,7 +180,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 8
+      "count": 7
     },
     {
       "source": "日本スワップミート協会",
@@ -318,7 +308,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 14,
+    "unique_events": 13,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
