@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T21:54:00.427772+00:00",
+  "updated_at": "2026-11-28T21:43:31.562305+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -24,16 +24,6 @@
     ]
   },
   "events": [
-    {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2026-11-29",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
     {
       "name": "スーパーセンター プラント木津川 フリーマーケット(11月)",
       "type": "フリーマーケット",
@@ -91,16 +81,6 @@
       "place": "原池公園 特設会場",
       "url": "https://swapmeet.ne.jp/info/baraike_park",
       "date": "2026-12-12",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "さきしまコスモタワーチャリティフリマ(12月)",
-      "type": "フリーマーケット",
-      "pref": "大阪",
-      "place": "大阪府咲洲庁舎(さきしまコスモタワー)フェスパ 1F特設会場",
-      "url": "https://swapmeet.ne.jp/info/cosmotower",
-      "date": "2026-12-13",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -176,7 +156,7 @@
     }
   ],
   "collection_log": [
-    "サンシャインワーフ神戸: 7 records",
+    "サンシャインワーフ神戸: 6 records",
     "fmfm 関西骨董市・蚤の市: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "fmfm 関西フリーマーケット: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "日本ガレージセール協会: 0 records",
@@ -200,7 +180,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 8
+      "count": 7
     },
     {
       "source": "日本スワップミート協会",
@@ -297,7 +277,7 @@
     {
       "source": "サンシャインワーフ神戸",
       "status": "取得成功",
-      "count": 7
+      "count": 6
     },
     {
       "source": "fmfm 関西骨董市・蚤の市",
@@ -328,7 +308,7 @@
     "generic_failed": 5,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 15,
+    "unique_events": 13,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
