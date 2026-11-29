@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:43:31.562305+00:00",
+  "updated_at": "2026-11-29T21:45:56.908636+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -25,32 +25,22 @@
   },
   "events": [
     {
-      "name": "スーパーセンター プラント木津川 フリーマーケット(11月)",
-      "type": "フリーマーケット",
-      "pref": "京都",
-      "place": "スーパーセンター プラント木津川店",
-      "url": "https://www.nadeshikofurima.com/",
-      "date": "2026-11-29",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "花博つるみ緑地フリーマーケット(11月)",
-      "type": "フリーマーケット",
-      "pref": "大阪",
-      "place": "花博記念公園鶴見緑地内ハナミズキホール附属展示場",
-      "url": "https://b-i-a.jp/",
-      "date": "2026-11-29",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
       "name": "平安神宮前 岡崎公園フリーマーケット(12月)",
       "type": "フリーマーケット",
       "pref": "京都",
       "place": "岡崎公園",
       "url": "https://www.nadeshikofurima.com/",
       "date": "2026-12-02",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "東本願寺前 お東さんフリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "東本願寺前市民広場",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-04",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -62,6 +52,16 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2026-12-05",
       "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "アルプラザ亀岡フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "京都",
+      "place": "アルプラザ亀岡",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-06",
+      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -81,6 +81,16 @@
       "place": "原池公園 特設会場",
       "url": "https://swapmeet.ne.jp/info/baraike_park",
       "date": "2026-12-12",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "さきしまコスモタワーチャリティフリマ(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "大阪府咲洲庁舎(さきしまコスモタワー)フェスパ 1F特設会場",
+      "url": "https://swapmeet.ne.jp/info/cosmotower",
+      "date": "2026-12-13",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -180,7 +190,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 7
+      "count": 8
     },
     {
       "source": "日本スワップミート協会",
@@ -251,7 +261,7 @@
     {
       "source": "MARKET DAYS",
       "url": "https://marketdays.jp/season/",
-      "status": "取得失敗: HTTPError: 403 Client Error: Forbidden for url: https://marketdays.jp/season/",
+      "status": "アクセス成功・対象イベント0件",
       "count": 0
     },
     {
@@ -304,11 +314,11 @@
     "registered": 18,
     "url_unverified": 2,
     "generic_with_events": 1,
-    "generic_accessible_zero": 6,
-    "generic_failed": 5,
+    "generic_accessible_zero": 7,
+    "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 13,
+    "unique_events": 14,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
