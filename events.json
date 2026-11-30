@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:45:56.908636+00:00",
+  "updated_at": "2026-11-30T21:55:14.203242+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -52,16 +52,6 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2026-12-05",
       "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "アルプラザ亀岡フリーマーケット(12月)",
-      "type": "フリーマーケット",
-      "pref": "京都",
-      "place": "アルプラザ亀岡",
-      "url": "https://www.nadeshikofurima.com/",
-      "date": "2026-12-06",
-      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -190,7 +180,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 8
+      "count": 7
     },
     {
       "source": "日本スワップミート協会",
@@ -318,7 +308,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 14,
+    "unique_events": 13,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
