@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:41:35.186562+00:00",
+  "updated_at": "2026-12-03T20:58:38.134386+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -24,16 +24,6 @@
     ]
   },
   "events": [
-    {
-      "name": "平安神宮前 岡崎公園フリーマーケット(12月)",
-      "type": "フリーマーケット",
-      "pref": "京都",
-      "place": "岡崎公園",
-      "url": "https://www.nadeshikofurima.com/",
-      "date": "2026-12-02",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
     {
       "name": "東本願寺前 お東さんフリーマーケット(12月)",
       "type": "フリーマーケット",
@@ -180,7 +170,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 7
+      "count": 6
     },
     {
       "source": "日本スワップミート協会",
@@ -251,7 +241,7 @@
     {
       "source": "MARKET DAYS",
       "url": "https://marketdays.jp/season/",
-      "status": "アクセス成功・対象イベント0件",
+      "status": "取得失敗: HTTPError: 403 Client Error: Forbidden for url: https://marketdays.jp/season/",
       "count": 0
     },
     {
@@ -304,11 +294,11 @@
     "registered": 18,
     "url_unverified": 2,
     "generic_with_events": 1,
-    "generic_accessible_zero": 7,
-    "generic_failed": 4,
+    "generic_accessible_zero": 6,
+    "generic_failed": 5,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 13,
+    "unique_events": 12,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
