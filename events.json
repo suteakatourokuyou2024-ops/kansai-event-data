@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:58:38.134386+00:00",
+  "updated_at": "2026-12-04T10:38:11.419488+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -241,7 +241,7 @@
     {
       "source": "MARKET DAYS",
       "url": "https://marketdays.jp/season/",
-      "status": "取得失敗: HTTPError: 403 Client Error: Forbidden for url: https://marketdays.jp/season/",
+      "status": "アクセス成功・対象イベント0件",
       "count": 0
     },
     {
@@ -294,8 +294,8 @@
     "registered": 18,
     "url_unverified": 2,
     "generic_with_events": 1,
-    "generic_accessible_zero": 6,
-    "generic_failed": 5,
+    "generic_accessible_zero": 7,
+    "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
     "unique_events": 12,
