@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:51:54.087146+00:00",
+  "updated_at": "2026-12-06T02:18:49.559591+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -55,26 +55,6 @@
       "status": "掲載情報・要開催確認"
     },
     {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2026-12-16",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2026-12-19",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
-    {
       "name": "安満遺跡公園フリーマーケット(12月)",
       "type": "フリーマーケット",
       "pref": "大阪",
@@ -83,40 +63,10 @@
       "date": "2026-12-19",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2027-01-11",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2027-01-16",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2027-01-30",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
     }
   ],
   "collection_log": [
-    "サンシャインワーフ神戸: 5 records",
+    "サンシャインワーフ神戸: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "fmfm 関西骨董市・蚤の市: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "fmfm 関西フリーマーケット: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "日本ガレージセール協会: 0 records",
@@ -205,7 +155,7 @@
     {
       "source": "万博蚤の市",
       "url": "https://vintagemarket.jp/",
-      "status": "アクセス成功・対象イベント0件",
+      "status": "取得失敗: PermissionError: robots.txt unavailable or access disallowed",
       "count": 0
     },
     {
@@ -236,8 +186,8 @@
   "legacy_report": [
     {
       "source": "サンシャインワーフ神戸",
-      "status": "取得成功",
-      "count": 5
+      "status": "取得失敗: PermissionError: robots.txt unavailable or access disallowed",
+      "count": 0
     },
     {
       "source": "fmfm 関西骨董市・蚤の市",
@@ -264,14 +214,13 @@
     "registered": 18,
     "url_unverified": 2,
     "generic_with_events": 1,
-    "generic_accessible_zero": 7,
-    "generic_failed": 4,
+    "generic_accessible_zero": 6,
+    "generic_failed": 5,
     "legacy_checks": 5,
-    "legacy_successful_checks": 1,
-    "unique_events": 9,
+    "legacy_successful_checks": 0,
+    "unique_events": 4,
     "active_sources": [
-      "ウォーカープラス",
-      "フリマへGO!"
+      "ウォーカープラス"
     ],
     "active_types": [
       "フリーマーケット"
