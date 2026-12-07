@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:18:49.559591+00:00",
+  "updated_at": "2026-12-07T02:24:55.993610+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -25,22 +25,32 @@
   },
   "events": [
     {
-      "name": "ファミリーフリーマーケット(12月)",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "国崎クリーンセンター啓発施設・ゆめほたる",
-      "url": "https://www.kunisakicc.jp/yumehotaru/",
-      "date": "2026-12-06",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
       "name": "ばらいけ公園 de フリマ(12月)",
       "type": "フリーマーケット",
       "pref": "大阪",
       "place": "原池公園 特設会場",
       "url": "https://swapmeet.ne.jp/info/baraike_park",
       "date": "2026-12-12",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "さきしまコスモタワーチャリティフリマ(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "大阪府咲洲庁舎(さきしまコスモタワー)フェスパ 1F特設会場",
+      "url": "https://swapmeet.ne.jp/info/cosmotower",
+      "date": "2026-12-13",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "ジャガータウンフリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "ジャガータウン",
+      "url": "https://www.nadeshikofurima.com/",
+      "date": "2026-12-13",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -55,6 +65,26 @@
       "status": "掲載情報・要開催確認"
     },
     {
+      "name": "サンシャインワーフ神戸 フリーマーケット",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "サンシャインワーフ神戸",
+      "url": "https://b-i-a.jp/reserve/sunshine/",
+      "date": "2026-12-16",
+      "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "サンシャインワーフ神戸 フリーマーケット",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "サンシャインワーフ神戸",
+      "url": "https://b-i-a.jp/reserve/sunshine/",
+      "date": "2026-12-19",
+      "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
       "name": "安満遺跡公園フリーマーケット(12月)",
       "type": "フリーマーケット",
       "pref": "大阪",
@@ -63,10 +93,40 @@
       "date": "2026-12-19",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "サンシャインワーフ神戸 フリーマーケット",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "サンシャインワーフ神戸",
+      "url": "https://b-i-a.jp/reserve/sunshine/",
+      "date": "2027-01-11",
+      "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "サンシャインワーフ神戸 フリーマーケット",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "サンシャインワーフ神戸",
+      "url": "https://b-i-a.jp/reserve/sunshine/",
+      "date": "2027-01-16",
+      "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "サンシャインワーフ神戸 フリーマーケット",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "サンシャインワーフ神戸",
+      "url": "https://b-i-a.jp/reserve/sunshine/",
+      "date": "2027-01-30",
+      "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
     }
   ],
   "collection_log": [
-    "サンシャインワーフ神戸: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
+    "サンシャインワーフ神戸: 5 records",
     "fmfm 関西骨董市・蚤の市: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "fmfm 関西フリーマーケット: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "日本ガレージセール協会: 0 records",
@@ -90,7 +150,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 4
+      "count": 5
     },
     {
       "source": "日本スワップミート協会",
@@ -155,7 +215,7 @@
     {
       "source": "万博蚤の市",
       "url": "https://vintagemarket.jp/",
-      "status": "取得失敗: PermissionError: robots.txt unavailable or access disallowed",
+      "status": "アクセス成功・対象イベント0件",
       "count": 0
     },
     {
@@ -186,8 +246,8 @@
   "legacy_report": [
     {
       "source": "サンシャインワーフ神戸",
-      "status": "取得失敗: PermissionError: robots.txt unavailable or access disallowed",
-      "count": 0
+      "status": "取得成功",
+      "count": 5
     },
     {
       "source": "fmfm 関西骨董市・蚤の市",
@@ -214,13 +274,14 @@
     "registered": 18,
     "url_unverified": 2,
     "generic_with_events": 1,
-    "generic_accessible_zero": 6,
-    "generic_failed": 5,
+    "generic_accessible_zero": 7,
+    "generic_failed": 4,
     "legacy_checks": 5,
-    "legacy_successful_checks": 0,
-    "unique_events": 4,
+    "legacy_successful_checks": 1,
+    "unique_events": 10,
     "active_sources": [
-      "ウォーカープラス"
+      "ウォーカープラス",
+      "フリマへGO!"
     ],
     "active_types": [
       "フリーマーケット"
