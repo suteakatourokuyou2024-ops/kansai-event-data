@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:52:31.616087+00:00",
+  "updated_at": "2026-12-12T10:57:04.938745+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -30,6 +30,16 @@
       "pref": "大阪",
       "place": "原池公園 特設会場",
       "url": "https://swapmeet.ne.jp/info/baraike_park",
+      "date": "2026-12-12",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "イオンタウン富雄南フリーマーケット(12月)",
+      "type": "フリーマーケット",
+      "pref": "奈良",
+      "place": "イオンタウン富雄南",
+      "url": "https://www.nadeshikofurima.com/",
       "date": "2026-12-12",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
@@ -150,7 +160,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 5
+      "count": 6
     },
     {
       "source": "日本スワップミート協会",
@@ -278,7 +288,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 10,
+    "unique_events": 11,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
