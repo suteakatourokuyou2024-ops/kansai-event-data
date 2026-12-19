@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:22:24.701001+00:00",
+  "updated_at": "2026-12-19T00:14:35.217406+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -24,16 +24,6 @@
     ]
   },
   "events": [
-    {
-      "name": "サンシャインワーフ神戸 フリーマーケット",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "サンシャインワーフ神戸",
-      "url": "https://b-i-a.jp/reserve/sunshine/",
-      "date": "2026-12-19",
-      "source": "フリマへGO!",
-      "status": "掲載情報・要開催確認"
-    },
     {
       "name": "安満遺跡公園フリーマーケット(12月)",
       "type": "フリーマーケット",
@@ -106,7 +96,7 @@
     }
   ],
   "collection_log": [
-    "サンシャインワーフ神戸: 4 records",
+    "サンシャインワーフ神戸: 3 records",
     "fmfm 関西骨董市・蚤の市: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "fmfm 関西フリーマーケット: SKIPPED (PermissionError: robots.txt unavailable or access disallowed)",
     "日本ガレージセール協会: 0 records",
@@ -227,7 +217,7 @@
     {
       "source": "サンシャインワーフ神戸",
       "status": "取得成功",
-      "count": 4
+      "count": 3
     },
     {
       "source": "fmfm 関西骨董市・蚤の市",
@@ -258,7 +248,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 8,
+    "unique_events": 7,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
