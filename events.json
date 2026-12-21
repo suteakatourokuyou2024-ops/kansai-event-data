@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:50:04.895770+00:00",
+  "updated_at": "2026-12-21T00:20:13.371134+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -25,12 +25,12 @@
   },
   "events": [
     {
-      "name": "イズミヤショッピングセンター西神戸フリマ(12月)",
+      "name": "イズミヤショッピングセンター広陵店フリーマーケット(12月)",
       "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "イズミヤショッピングセンター西神戸1F正面玄関外広場",
-      "url": "https://www.b-i-a.jp/",
-      "date": "2026-12-20",
+      "pref": "奈良",
+      "place": "イズミヤショッピングセンター広陵 1階平面駐車場",
+      "url": "https://b-i-a.jp/",
+      "date": "2026-12-26",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -45,12 +45,32 @@
       "status": "掲載情報・要開催確認"
     },
     {
+      "name": "つかしん de フリマ(12月)",
+      "type": "フリーマーケット",
+      "pref": "兵庫",
+      "place": "グンゼタウンセンターつかしん内(にしまちテラス・カリヨンガーデン)",
+      "url": "https://swapmeet.ne.jp/info/?tsukashin",
+      "date": "2026-12-27",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
       "name": "スーパーセンター プラント木津川 フリーマーケット(12月)",
       "type": "フリーマーケット",
       "pref": "京都",
       "place": "スーパーセンター プラント木津川店",
       "url": "https://www.nadeshikofurima.com/",
       "date": "2026-12-27",
+      "source": "ウォーカープラス",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "イズミヤショッピングセンター八尾フリマ(1月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "イズミヤショッピングセンター八尾 屋上駐車場",
+      "url": "https://www.b-i-a.jp/",
+      "date": "2027-01-09",
       "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
@@ -72,6 +92,16 @@
       "url": "https://b-i-a.jp/reserve/sunshine/",
       "date": "2027-01-16",
       "source": "フリマへGO!",
+      "status": "掲載情報・要開催確認"
+    },
+    {
+      "name": "さきしまコスモタワーチャリティフリマ(1月)",
+      "type": "フリーマーケット",
+      "pref": "大阪",
+      "place": "大阪府咲洲庁舎(さきしまコスモタワー)フェスパ 1F特設会場",
+      "url": "https://swapmeet.ne.jp/info/cosmotower",
+      "date": "2027-01-17",
+      "source": "ウォーカープラス",
       "status": "掲載情報・要開催確認"
     },
     {
@@ -110,7 +140,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 3
+      "count": 6
     },
     {
       "source": "日本スワップミート協会",
@@ -238,7 +268,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 6,
+    "unique_events": 9,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
