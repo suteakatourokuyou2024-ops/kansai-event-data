@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:17:45.958129+00:00",
+  "updated_at": "2026-12-25T01:12:55.921221+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -95,16 +95,6 @@
       "status": "掲載情報・要開催確認"
     },
     {
-      "name": "さきしまコスモタワーチャリティフリマ(1月)",
-      "type": "フリーマーケット",
-      "pref": "大阪",
-      "place": "大阪府咲洲庁舎(さきしまコスモタワー)フェスパ 1F特設会場",
-      "url": "https://swapmeet.ne.jp/info/cosmotower",
-      "date": "2027-01-17",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
       "name": "サンシャインワーフ神戸 フリーマーケット",
       "type": "フリーマーケット",
       "pref": "兵庫",
@@ -170,7 +160,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 6
+      "count": 5
     },
     {
       "source": "日本スワップミート協会",
@@ -298,7 +288,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 12,
+    "unique_events": 11,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
