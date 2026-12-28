@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:30:22.140111+00:00",
+  "updated_at": "2026-12-28T00:50:32.239250+00:00",
   "coverage": {
     "prefectures": [
       "大阪",
@@ -24,26 +24,6 @@
     ]
   },
   "events": [
-    {
-      "name": "つかしん de フリマ(12月)",
-      "type": "フリーマーケット",
-      "pref": "兵庫",
-      "place": "グンゼタウンセンターつかしん内(にしまちテラス・カリヨンガーデン)",
-      "url": "https://swapmeet.ne.jp/info/?tsukashin",
-      "date": "2026-12-27",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
-    {
-      "name": "スーパーセンター プラント木津川 フリーマーケット(12月)",
-      "type": "フリーマーケット",
-      "pref": "京都",
-      "place": "スーパーセンター プラント木津川店",
-      "url": "https://www.nadeshikofurima.com/",
-      "date": "2026-12-27",
-      "source": "ウォーカープラス",
-      "status": "掲載情報・要開催確認"
-    },
     {
       "name": "イズミヤショッピングセンター八尾フリマ(1月)",
       "type": "フリーマーケット",
@@ -150,7 +130,7 @@
       "source": "ウォーカープラス",
       "url": "https://www.walkerplus.com/event_list/ar0700/eg0115/",
       "status": "取得成功",
-      "count": 4
+      "count": 2
     },
     {
       "source": "日本スワップミート協会",
@@ -278,7 +258,7 @@
     "generic_failed": 4,
     "legacy_checks": 5,
     "legacy_successful_checks": 1,
-    "unique_events": 10,
+    "unique_events": 8,
     "active_sources": [
       "ウォーカープラス",
       "フリマへGO!"
